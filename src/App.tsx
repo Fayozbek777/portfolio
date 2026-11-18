@@ -40,7 +40,6 @@ import {
   Send,
 } from "lucide-react";
 
-import { sendToTelegram } from "./services/send.js";
 import { contactSchema, parseErrors } from "./shared/form";
 import { formatUz } from "./shared/phone";
 
